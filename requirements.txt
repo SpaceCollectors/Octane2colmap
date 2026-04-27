@@ -1,0 +1,5 @@
+numpy
+OpenEXR
+Imath
+Pillow
+open3d
